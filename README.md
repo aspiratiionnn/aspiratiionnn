@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Akansha Singh! 👋
 
-<!--
-**aspiratiionnn/aspiratiionnn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+- 🎓 First-year B.Sc. (Hons.) Data Science student at K.R. Mangalam University, Gurugram.
+- 🌱 Currently learning Python, Data Science, and Web Development.
+- 💡 Interested in Data Analytics, Artificial Intelligence, and Machine Learning.
+- 🚀 Exploring new technologies and improving my programming skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Languages | Python, HTML, CSS |
+| Libraries | Pandas, NumPy, Matplotlib |
+| Tools | Git, GitHub, Google Colab, VS Code |
+| Concepts | Data Analysis, Data Visualization, Python Programming |
+
+## Featured Projects
+
+### 1. Factors Affecting Student Performance
+- Data analysis project using Python and Pandas.
+- Explored student performance patterns and visualized findings.
+
+### 2. Learnify – Online Learning Platform
+- Beginner-level web development project using HTML and CSS.
+
+## Currently Working On
+
+- Improving my Python programming skills.
+- Learning Data Science concepts.
+- Building academic and personal projects.
+
+## Connect With Me
+
+- **LinkedIn:** Add your LinkedIn profile URL here.
+- **GitHub:** https://github.com/aspiratiionnn
