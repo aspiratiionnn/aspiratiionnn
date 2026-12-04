@@ -33,5 +33,5 @@
 
 ## Connect With Me
 
-- **LinkedIn:** Add your LinkedIn profile URL here.
+- **LinkedIn:** https://www.linkedin.com/in/akansha5ingh/
 - **GitHub:** https://github.com/aspiratiionnn
